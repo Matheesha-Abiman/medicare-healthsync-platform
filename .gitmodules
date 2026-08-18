@@ -1,0 +1,9 @@
+[submodule "healthsync-api-gateway"]
+	path = healthsync-api-gateway
+	url = https://github.com/Matheesha-Abiman/healthsync-api-gateway.git
+[submodule "healthsync-config-server"]
+	path = healthsync-config-server
+	url = https://github.com/Matheesha-Abiman/healthsync-config-server.git
+[submodule "healthsync-service-registry"]
+	path = healthsync-service-registry
+	url = https://github.com/Matheesha-Abiman/healthsync-service-registry.git
