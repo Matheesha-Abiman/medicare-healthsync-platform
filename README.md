@@ -1,8 +1,22 @@
 # 🏥 MediCare HealthSync — Microservices Platform Repository
 
-Parent super-repository for the **MediCare HealthSync Infrastructure & Platform Layer**. This repository orchestrates foundational microservice components using **Git Submodules** in a clean **Polyrepo Architecture**.
 
----
+Parent repository for the MediCare HealthSync infrastructure and platform layer. It connects the API Gateway, Config Server, and Eureka Service Registry through Git Submodules.
+
+## Student Information
+
+| Field | Details |
+|---|---|
+| Student Name | Matheesha Abiman |
+| Student Number | 241722050 |
+| Slack Handle | [YOUR SLACK HANDLE - OPTIONAL] |
+| GCP Project ID | `[YOUR GCP PROJECT ID]` |
+
+ 
+## Project Description
+
+The platform layer provides the infrastructure services required to connect and manage the MediCare HealthSync business microservices.
+
 
 ## 🏛️ Ecosystem Architecture
 
@@ -13,7 +27,26 @@ MediCare HealthSync Platform (Port 7000 Gateway / 9000 Config / 9001 Registry)
 └── 📡 healthsync-service-registry  (Port 9001 - Netflix Eureka Discovery Server)
 ```
 
----
+## Architecture
+
+```text
+Web Application
+      |
+      v
+API Gateway :7000
+      |
+      v
+Eureka Service Registry :9001
+      |
+      +--> Patient Service :8000
+      +--> Doctor Service :8001
+      +--> Appointment Service :8002
+
+Config Server :9000
+      |
+      +--> Centralized configuration
+```
+ 
 
 ## 🔗 Git Submodules in this Repository
 
@@ -24,6 +57,49 @@ MediCare HealthSync Platform (Port 7000 Gateway / 9000 Config / 9001 Registry)
 | **Service Registry** | [healthsync-service-registry](https://github.com/Matheesha-Abiman/healthsync-service-registry) | Eureka Discovery Server registering active service instances on port 9001 |
 
 ---
+
+
+## Technology Stack
+
+- Java
+- Spring Boot 3
+- Spring Cloud
+- Maven
+- REST APIs
+- Git and GitHub
+- Google Cloud Platform (GCP)
+
+## Getting Started
+
+### Prerequisites
+
+- JDK 21 or 25
+- Maven
+- Git
+- MySQL and/or MongoDB as required by the service
+- Node.js and npm for the web application
+- GCP access for cloud deployment
+
+### Clone
+
+```bash
+git clone <REPOSITORY_URL>
+cd <REPOSITORY_FOLDER>
+```
+
+### Clone With Submodules
+
+```bash
+git clone --recurse-submodules https://github.com/Matheesha-Abiman/medicare-healthsync-platform.git
+cd medicare-healthsync-platform
+```
+
+Or initialize submodules after cloning:
+
+```bash
+git submodule update --init --recursive
+
+
 
 ## 📦 Complete 9-Repository Polyrepo Blueprint
 
@@ -46,16 +122,10 @@ MediCare HealthSync Platform (Port 7000 Gateway / 9000 Config / 9001 Registry)
 
 ---
 
-## 🚀 Cloning & Local Setup
+ ```
 
-Clone this parent repository along with all its initialized submodules:
+## Repository Role
 
-```bash
-git clone --recurse-submodules https://github.com/Matheesha-Abiman/medicare-healthsync-platform.git
-cd medicare-healthsync-platform
-```
+This is the Backend Platform Parent Repository for the MediCare HealthSync Polyrepo architecture.
 
-If cloned without `--recurse-submodules`:
-```bash
-git submodule update --init --recursive
-```
+---
